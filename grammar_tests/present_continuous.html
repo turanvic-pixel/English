@@ -501,13 +501,14 @@ const PC_SA_CH = [
 ];
 
 // КРАТКИЙ ОТВЕТ — заполнить
+// Формат: {q, a, w} — совместим с mcq(), как в PR_SA_FILL (present_simple.html)
 const PC_SA_FILL = [
-  { before:"Is Mary swimming?  — Yes, she", blank:"is",   after:"." },
-  { before:"Are they watching a film?  — No, they", blank:"aren't", after:"." },
-  { before:"Is he writing a letter?  — Yes, he", blank:"is", after:"." },
-  { before:"Are you talking?  — No, I'm", blank:"not",  after:"." },
-  { before:"Is she reading?  — No, she", blank:"isn't", after:"." },
-  { before:"Are we working?  — Yes, we", blank:"are",   after:"." },
+  { q:"Is Mary swimming?\n— Yes, she ___.",        a:"is",     w:["are","am","isn't"] },
+  { q:"Are they watching a film?\n— No, they ___.", a:"aren't", w:["isn't","don't","are"] },
+  { q:"Is he writing a letter?\n— Yes, he ___.",   a:"is",     w:["are","am","isn't"] },
+  { q:"Are you talking?\n— No, I'm ___.",          a:"not",    w:["isn't","aren't","no"] },
+  { q:"Is she reading?\n— No, she ___.",           a:"isn't",  w:["aren't","is","not"] },
+  { q:"Are we working?\n— Yes, we ___.",           a:"are",    w:["is","am","aren't"] },
 ];
 
 // КРАТКИЙ ОТВЕТ — порядок слов
